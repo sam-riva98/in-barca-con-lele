@@ -158,7 +158,8 @@ export class SummaryScene extends Phaser.Scene {
       this.tweens.add({ targets: badge, alpha: 1, duration: 300, delay: 1700, onStart: () => audio.jingle('record') });
       this.tweens.add({ targets: badge, y: 70, duration: 500, delay: 2000, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
     }
-    pixelText(this, SW - 8, SH - 10, 'ESC: MENU', UI.dim).setOrigin(1, 0);
+    pixelText(this, SW - 8, SH - 10, 'ESC: MENU', UI.dim).setOrigin(1, 0)
+      .setInteractive({ useHandCursor: true }).on('pointerdown', () => this.goMenu()); // tocco su telefono
     this.input.keyboard.on('keydown-ESC', () => this.goMenu());
 
     // --- Pulsanti ---------------------------------------------------------------------
