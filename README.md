@@ -35,11 +35,29 @@ La cartella `dist/` si può caricare su qualunque hosting statico.
 | P / Esc | Pausa (riprendi, audio sì/no, torna al menu) |
 | Z | Interagisci: vara la barca (jeep nella piazzola), sali in barca, attracca al molo, carica la barca sul carrello, sali in jeep |
 
+## Su smartphone e tablet
+
+Il gioco si gioca anche col telefono **in orizzontale** (in verticale compare l'invito a ruotarlo e il gioco si ferma). Sui dispositivi touch compaiono comandi sullo schermo:
+
+| Comando | Equivale a |
+|---|---|
+| Croce a sinistra (si può far scivolare il dito, anche in diagonale) | Frecce |
+| SPAZIO, il pulsante grande (tienilo premuto per caricare e per recuperare) | Spazio |
+| S | S (canna) |
+| Z | Z (azione) |
+| II in alto a destra | Pausa |
+| [ ] in alto a sinistra | Schermo intero (Android; su iPhone Safari non lo permette: meglio "Aggiungi a Home") |
+
+In jeep e a piedi restano solo la croce e Z. Menu, pausa e riepilogo si usano toccando le voci.
+
+I comandi sono in `src/ui/TouchControls.js`: "premono" i tasti veri, quindi il resto del gioco non sa se stai usando tastiera o dita. Per vederli anche dal computer aggiungi `?touch` all'indirizzo.
+
 ## Debug
 
 - `?timescale=20` fa scorrere la giornata 20 volte più veloce.
 - `?rain=1&fog=0.5` forza pioggia e nebbia (valori da 0 a 1; di solito vengono da `levels.js`).
 - `?day=3` e `?lake` saltano il menu.
+- `?touch` mostra i comandi touch anche sul computer (`?touch=0` li nasconde sul telefono).
 - `?lake` salta l'arrivo in jeep e parte direttamente dal lago.
 - `?day=3` parte direttamente dal giorno indicato.
 - `?debug` mostra i branchi di pesci (cerchi gialli = persici, rosa = trote).
@@ -89,6 +107,7 @@ src/
     Hud.js             pannelli in alto (pesci, obiettivo, orologio)
     MessageBox.js      riquadro dei messaggi
     ReelMeter.js       mini-gioco di recupero (barra di tensione)
+    TouchControls.js   comandi touch per smartphone e avviso di rotazione
     MenuList.js        lista di voci per menu e pausa
     DayIntro.js        schermata d'apertura del giorno (novità, obiettivi, limiti)
     WardenIndicator.js freccia a bordo schermo quando il guardiapesca si avvicina
