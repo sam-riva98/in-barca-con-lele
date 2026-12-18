@@ -1,0 +1,35 @@
+name: Bug
+description: Qualcosa non funziona come dovrebbe
+labels: [bug]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa succede
+      description: Descrivi il problema. Uno screenshot aiuta molto.
+    validations:
+      required: true
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come riprodurlo
+      placeholder: |
+        1. Giorno 2, vado verso il molo
+        2. Premo Z mentre il guardiapesca mi insegue
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Cosa ti aspettavi
+  - type: input
+    id: browser
+    attributes:
+      label: Browser e sistema
+      placeholder: Chrome 131 su macOS
+  - type: textarea
+    id: console
+    attributes:
+      label: Errori in console (se ci sono)
+      render: text

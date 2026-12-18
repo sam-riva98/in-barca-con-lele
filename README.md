@@ -1,5 +1,10 @@
 # In barca con Lele
 
+[![CI](https://github.com/sam-riva98/in-barca-con-lele/actions/workflows/ci.yml/badge.svg)](https://github.com/sam-riva98/in-barca-con-lele/actions/workflows/ci.yml)
+[![Licenza MIT](https://img.shields.io/badge/licenza-MIT-green.svg)](LICENSE)
+
+**Gioca subito nel browser: https://sam-riva98.github.io/in-barca-con-lele/**
+
 Videogioco 2D in pixel art moderna per browser (risoluzione interna 480x270, scalata a intero). Phaser 3 + Vite, nessun backend, nessun asset esterno: sprite, sfondi, acqua e font sono generati da codice all'avvio.
 
 ## Avvio
@@ -29,7 +34,6 @@ La cartella `dist/` si può caricare su qualunque hosting statico.
 | Spazio | Tieni premuto per caricare, rilascia per lanciare; con la lenza in acqua: recupera. Quando compare "!" premi subito per ferrare; durante il recupero tieni/lascia per gestire la tensione |
 | P / Esc | Pausa (riprendi, audio sì/no, torna al menu) |
 | Z | Interagisci: vara la barca (jeep nella piazzola), sali in barca, attracca al molo, carica la barca sul carrello, sali in jeep |
-| P | Pausa (fase 6) |
 
 ## Debug
 
@@ -147,3 +151,11 @@ Numeri della jeep e della camminata in `config/balance.js` (sezione `drive`); ma
 - **Menu iniziale:** Nuova partita, Continua (riparte dal giorno raggiunto con il totale accumulato), Comandi, Audio sì/no. In basso c'è il record.
 - **Audio:** tutto generato con WebAudio, senza file. Le musiche (menu, strada, lago, inseguimento del guardiapesca, motivi di fine giornata) sono scritte come spartiti testuali in `config/music.js` e si possono modificare. Ci sono effetti per canna, lancio, galleggiante, abboccata, mulinello, cattura, lenza spezzata, sirena del guardiapesca, varo, portiere, passi e menu, più il rumore continuo del motore di barca e jeep. Il browser fa partire l'audio solo dopo il primo tasto o clic.
 - **Salvataggio** in `localStorage` (chiave `inBarcaConLele.v1`): miglior totale partita, giorno da cui continuare, preferenza audio. Per azzerarlo: `localStorage.removeItem('inBarcaConLele.v1')` nella console.
+
+## Contribuire
+
+Il progetto è aperto: bug, idee, nuovi giorni, grafica e musica sono benvenuti. Si lavora con pull request verso `main`, che ricompilano il gioco in automatico. Tutti i passaggi sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licenza
+
+[MIT](LICENSE).

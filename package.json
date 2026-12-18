@@ -2,6 +2,12 @@
   "name": "in-barca-con-lele",
   "private": true,
   "version": "0.1.0",
+  "description": "Gioco pixel-art 2D per browser: Lele pesca su un lago trentino",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sam-riva98/in-barca-con-lele.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -13,5 +19,8 @@
   },
   "devDependencies": {
     "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

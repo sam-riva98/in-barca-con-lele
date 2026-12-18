@@ -1,0 +1,28 @@
+name: Idea o miglioramento
+description: Proponi una novità per il gioco
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: L'idea
+      description: Cosa vorresti aggiungere o cambiare, e perché renderebbe il gioco migliore.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Gameplay / pesca
+        - Livelli e bilanciamento
+        - Grafica
+        - Musica e suoni
+        - Menu e interfaccia
+        - Altro
+  - type: checkboxes
+    id: mano
+    attributes:
+      label: Contributo
+      options:
+        - label: Mi piacerebbe realizzarla io con una pull request
