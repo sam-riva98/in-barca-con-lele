@@ -1,0 +1,33 @@
+import Phaser from 'phaser';
+import { BootScene } from './scenes/BootScene.js';
+import { LakeScene } from './scenes/LakeScene.js';
+import { GalleryScene } from './scenes/GalleryScene.js';
+import { SummaryScene } from './scenes/SummaryScene.js';
+import { DriveScene } from './scenes/DriveScene.js';
+import { MenuScene } from './scenes/MenuScene.js';
+import { PauseScene } from './scenes/PauseScene.js';
+import { SCREEN } from './config/world.js';
+
+// Zoom intero (pixel sempre quadrati). Se la finestra è più piccola della
+// risoluzione interna si scende sotto 1 per non tagliare il gioco.
+function bestZoom() {
+  const z = Math.min(window.innerWidth / SCREEN.width, window.innerHeight / SCREEN.height);
+  return z >= 1 ? Math.floor(z) : z;
+}
+
+const game = new Phaser.Game({
+  type: Phaser.WEBGL,
+  parent: 'game',
+  width: SCREEN.width,
+  height: SCREEN.height,
+  pixelArt: true,
+  roundPixels: true,
+  backgroundColor: '#0e1420',
+  scale: { mode: Phaser.Scale.NONE, zoom: bestZoom() },
+  scene: [BootScene, MenuScene, DriveScene, LakeScene, SummaryScene, PauseScene, GalleryScene],
+});
+
+window.addEventListener('resize', () => game.scale.setZoom(bestZoom()));
+
+// Comodo per il debug dalla console del browser.
+window.__game = game;
