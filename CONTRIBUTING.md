@@ -34,6 +34,10 @@ Quando la PR entra in `main`, il gioco su GitHub Pages si aggiorna da solo.
 
 Vedi la sezione *Debug* del [README](README.md): `?day=3`, `?lake`, `?timescale=20`, `?debug`, `?gallery` (vetrina di tutti gli sprite).
 
+## Licenza dei contributi
+
+Il progetto è distribuito con la licenza [PolyForm Noncommercial 1.0.0](LICENSE), che non consente l'uso commerciale. Aprendo una pull request accetti che il tuo contributo sia distribuito con la stessa licenza.
+
 ## Comportamento
 
 Partecipando accetti il [Codice di condotta](CODE_OF_CONDUCT.md). In breve: gentilezza, rispetto, critiche al codice e mai alle persone.

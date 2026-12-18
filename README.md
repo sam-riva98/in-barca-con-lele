@@ -1,7 +1,7 @@
 # In barca con Lele
 
 [![CI](https://github.com/sam-riva98/in-barca-con-lele/actions/workflows/ci.yml/badge.svg)](https://github.com/sam-riva98/in-barca-con-lele/actions/workflows/ci.yml)
-[![Licenza MIT](https://img.shields.io/badge/licenza-MIT-green.svg)](LICENSE)
+[![Licenza: PolyForm Noncommercial](https://img.shields.io/badge/licenza-non%20commerciale-orange.svg)](LICENSE)
 
 **Gioca subito nel browser: https://sam-riva98.github.io/in-barca-con-lele/**
 
@@ -158,4 +158,6 @@ Il progetto è aperto: bug, idee, nuovi giorni, grafica e musica sono benvenuti.
 
 ## Licenza
 
-[MIT](LICENSE).
+[PolyForm Noncommercial 1.0.0](LICENSE). Puoi giocare, studiare il codice, modificarlo e ridistribuirlo per **scopi non commerciali** (uso personale, hobby, scuola, associazioni). **L'uso commerciale non è consentito**: vendere il gioco o sue versioni modificate, inserirlo in prodotti a pagamento o monetizzarlo. Per un uso commerciale serve un accordo con l'autore: apri una issue.
+
+Chi ridistribuisce il gioco deve includere il file `LICENSE`, con la riga `Required Notice` che contiene.
